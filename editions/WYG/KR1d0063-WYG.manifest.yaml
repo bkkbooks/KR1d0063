@@ -1,0 +1,70 @@
+canonical_identifier: bkk:krp/KR1d0063/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR1d0063/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 表記集傳
+  date: '2015-08-24 22:10:32.930371'
+  source:
+    repository: kanripo
+    path: KR1d0063
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR1d0063_000-WYG.yaml, hash: 'sha256:3f4049b5aff9ea53168ffb3522c152b1f30bef46fa374afaf9c03ea0da79c76d'}
+  - {seq: 1, filename: KR1d0063_001-WYG.yaml, hash: 'sha256:8b2dc5ae267cc2b1021d1c801b4533011e08c6bc857e2e09723750fc3058a2e8'}
+  - {seq: 2, filename: KR1d0063_002-WYG.yaml, hash: 'sha256:25317942d53fb2911d4c2634461ef4a5dcb80173e678119d036e757698d60719'}
+  - {seq: 3, filename: KR1d0063_003-WYG.yaml, hash: 'sha256:bf15d684ab4252c2fb3ca73f5ff0dbbb4168a49a42f813e5c4d93f0cb533bbd5'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR1d0063_000-WYG.markers.yaml, hash: 'sha256:c6de0a8e09f4ef7283f3222bf291915864393ddc2b5cb620dd8407ab7875e64b'}
+  - {seq: 1, role: markers, filename: assets/KR1d0063_001-WYG.markers.yaml, hash: 'sha256:52a469539d511d0e712501ab90c0c98f3912b8fda7175d089b1b54f15a3379e0'}
+  - {seq: 2, role: markers, filename: assets/KR1d0063_002-WYG.markers.yaml, hash: 'sha256:fc355f4c930533030bf13deb6e42db304e7fa765b16adaa7d8d084a42d0db3b2'}
+  - {seq: 3, role: markers, filename: assets/KR1d0063_003-WYG.markers.yaml, hash: 'sha256:626c38aa3cd7e788a65208367622129097b661548b519977d28677e954e64963'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR1d0063_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 594
+  label: juan 000
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR1d0063_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 39231
+  label: juan 001
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR1d0063_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 45499
+  label: juan 002
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR1d0063_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 5675
+  label: juan 003
+  type: section
+  level: 1
+hash: sha256:76fcb7bb51eb531323ddb9552743f98409b7f07cbbde3ee08cd202d3bce8c91f
